@@ -1,0 +1,143 @@
+{
+  "baseline-start": {
+    "ms": 75113,
+    "verified": false,
+    "winner": "N30",
+    "entries": 36
+  },
+  "fast-start": {
+    "ms": 16000,
+    "verified": true,
+    "winner": "N19",
+    "entries": 36
+  },
+  "baseline-repeat": {
+    "ms": 73550,
+    "verified": false,
+    "winner": "N19",
+    "entries": 36
+  },
+  "fast-repeat": {
+    "ms": 14944,
+    "verified": true,
+    "winner": "N20",
+    "entries": 36
+  },
+  "guard": {
+    "audit_isolated": true,
+    "held_session_closed": true,
+    "rejected": true
+  },
+  "warm-v2": {
+    "node": "N20",
+    "samples": [
+      {
+        "node": "WARM",
+        "ok": true,
+        "tls_ms": 2472,
+        "ms": 2922,
+        "hit": false
+      },
+      {
+        "node": "BEST",
+        "ok": true,
+        "tls_ms": 2634,
+        "ms": 3066,
+        "hit": false
+      },
+      {
+        "node": "WARM",
+        "ok": true,
+        "tls_ms": 423,
+        "ms": 846,
+        "hit": true
+      },
+      {
+        "node": "BEST",
+        "ok": true,
+        "tls_ms": 1737,
+        "ms": 2153,
+        "hit": false
+      },
+      {
+        "node": "WARM",
+        "ok": true,
+        "tls_ms": 528,
+        "ms": 962,
+        "hit": true
+      },
+      {
+        "node": "BEST",
+        "ok": true,
+        "tls_ms": 1785,
+        "ms": 2231,
+        "hit": false
+      },
+      {
+        "node": "WARM",
+        "ok": true,
+        "tls_ms": 444,
+        "ms": 866,
+        "hit": true
+      },
+      {
+        "node": "BEST",
+        "ok": true,
+        "tls_ms": 1787,
+        "ms": 2234,
+        "hit": false
+      },
+      {
+        "node": "WARM",
+        "ok": true,
+        "tls_ms": 440,
+        "ms": 873,
+        "hit": true
+      },
+      {
+        "node": "BEST",
+        "ok": true,
+        "tls_ms": 1835,
+        "ms": 2261,
+        "hit": false
+      },
+      {
+        "node": "WARM",
+        "ok": true,
+        "tls_ms": 501,
+        "ms": 922,
+        "hit": true
+      },
+      {
+        "node": "BEST",
+        "ok": true,
+        "tls_ms": 1723,
+        "ms": 2140,
+        "hit": false
+      },
+      {
+        "node": "WARM",
+        "ok": true,
+        "tls_ms": 453,
+        "ms": 886,
+        "hit": true
+      }
+    ],
+    "exit_after": true,
+    "exit_before": true,
+    "summary": {
+      "BEST": {
+        "total": 6,
+        "success": 6,
+        "median_ms": 2232.5,
+        "p95_ms": 3066
+      },
+      "WARM": {
+        "total": 6,
+        "success": 6,
+        "median_ms": 879.5,
+        "p95_ms": 962
+      }
+    }
+  }
+}

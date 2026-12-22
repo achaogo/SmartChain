@@ -1,0 +1,36 @@
+# 仅作为 SmartChain 的本地输入结构示例。复制到仓库之外后填写。
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  nameserver: [https://223.5.5.5/dns-query, https://doh.pub/dns-query]
+proxy-providers:
+  local:
+    exclude-filter: '^(套餐到期|剩余流量)'
+    payload:
+      - name: demo
+        type: anytls
+        server: entry.example.invalid
+        port: 443
+        sni: entry.example.invalid
+        password: "REPLACE_ME"
+        skip-cert-verify: false
+        client-fingerprint: chrome
+        udp: true
+proxies:
+  - name: exit
+    type: socks5
+    server: 192.0.2.1
+    port: 443
+    username: "REPLACE_USER"
+    password: "REPLACE_PASSWORD"
+    dialer-proxy: entry
+    udp: true
+rules:
+  - DOMAIN-SUFFIX,openai.com,GPT-链式
+  - DOMAIN-SUFFIX,chatgpt.com,GPT-链式
+  - DOMAIN-SUFFIX,claude.ai,GPT-链式
+  - GEOSITE,private,DIRECT
+  - GEOSITE,cn,DIRECT
+  - GEOIP,CN,DIRECT,no-resolve
+  - MATCH,其余流量

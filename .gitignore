@@ -1,0 +1,16 @@
+*
+!.gitignore
+!README.md
+!LICENSE
+!smartchain.py
+!engine.py
+!warm.py
+!example.yaml
+!warm.example.json
+!site.example.json
+!v2.example.json
+!scheduler.py
+!test_smartchain.py
+!requirements.txt
+!benchmark.example.json
+!REPORT.md

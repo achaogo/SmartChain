@@ -1,0 +1,852 @@
+{
+  "samples": [
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 2167,
+      "ms": 2584,
+      "entry": "IN-N19",
+      "pair": 1,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 454,
+      "ms": 914,
+      "entry": "IN-N20",
+      "pair": 1,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 3646,
+      "ms": 4076,
+      "entry": "IN-N19",
+      "pair": 2,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 484,
+      "ms": 1122,
+      "entry": "IN-N20",
+      "pair": 2,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 1780,
+      "ms": 2202,
+      "entry": "IN-N19",
+      "pair": 3,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 622,
+      "ms": 1055,
+      "entry": "IN-N20",
+      "pair": 3,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 2612,
+      "ms": 3072,
+      "entry": "IN-N19",
+      "pair": 4,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 480,
+      "ms": 939,
+      "entry": "IN-N20",
+      "pair": 4,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 4337,
+      "ms": 4799,
+      "entry": "IN-N29",
+      "pair": 5,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 618,
+      "ms": 1066,
+      "entry": "IN-N20",
+      "pair": 5,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 3064,
+      "ms": 3760,
+      "entry": "IN-N29",
+      "pair": 6,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 444,
+      "ms": 862,
+      "entry": "IN-N20",
+      "pair": 6,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 1869,
+      "ms": 2305,
+      "entry": "IN-N31",
+      "pair": 7,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 460,
+      "ms": 905,
+      "entry": "IN-N20",
+      "pair": 7,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 2201,
+      "ms": 2767,
+      "entry": "IN-N31",
+      "pair": 8,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 625,
+      "ms": 1517,
+      "entry": "IN-N20",
+      "pair": 8,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 1978,
+      "ms": 2447,
+      "entry": "IN-N31",
+      "pair": 9,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 961,
+      "ms": 1411,
+      "entry": "IN-N20",
+      "pair": 9,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 1717,
+      "ms": 2144,
+      "entry": "IN-N20",
+      "pair": 10,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 454,
+      "ms": 910,
+      "entry": "IN-N20",
+      "pair": 10,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 2192,
+      "ms": 2633,
+      "entry": "IN-N20",
+      "pair": 11,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 739,
+      "ms": 1166,
+      "entry": "IN-N20",
+      "pair": 11,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 1743,
+      "ms": 2164,
+      "entry": "IN-N20",
+      "pair": 12,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 463,
+      "ms": 926,
+      "entry": "IN-N20",
+      "pair": 12,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 1889,
+      "ms": 2359,
+      "entry": "IN-N20",
+      "pair": 13,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 457,
+      "ms": 905,
+      "entry": "IN-N20",
+      "pair": 13,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 2314,
+      "ms": 2730,
+      "entry": "IN-N19",
+      "pair": 14,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 464,
+      "ms": 950,
+      "entry": "IN-N20",
+      "pair": 14,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 2629,
+      "ms": 3520,
+      "entry": "IN-N19",
+      "pair": 15,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 997,
+      "ms": 1447,
+      "entry": "IN-N20",
+      "pair": 15,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 1774,
+      "ms": 2211,
+      "entry": "IN-N19",
+      "pair": 16,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 480,
+      "ms": 944,
+      "entry": "IN-N20",
+      "pair": 16,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 2851,
+      "ms": 3280,
+      "entry": "IN-N18",
+      "pair": 17,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 603,
+      "ms": 1073,
+      "entry": "IN-N20",
+      "pair": 17,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 2667,
+      "ms": 3400,
+      "entry": "IN-N18",
+      "pair": 18,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 515,
+      "ms": 945,
+      "entry": "IN-N20",
+      "pair": 18,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 1877,
+      "ms": 2630,
+      "entry": "IN-N18",
+      "pair": 19,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 434,
+      "ms": 845,
+      "entry": "IN-N20",
+      "pair": 19,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 2229,
+      "ms": 2663,
+      "entry": "IN-N19",
+      "pair": 20,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 476,
+      "ms": 1230,
+      "entry": "IN-N20",
+      "pair": 20,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 2368,
+      "ms": 3142,
+      "entry": "IN-N19",
+      "pair": 21,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 438,
+      "ms": 1284,
+      "entry": "IN-N20",
+      "pair": 21,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 1971,
+      "ms": 2442,
+      "entry": "IN-N19",
+      "pair": 22,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 476,
+      "ms": 1027,
+      "entry": "IN-N20",
+      "pair": 22,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 2503,
+      "ms": 2934,
+      "entry": "IN-N19",
+      "pair": 23,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 442,
+      "ms": 895,
+      "entry": "IN-N20",
+      "pair": 23,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 1880,
+      "ms": 2313,
+      "entry": "IN-N19",
+      "pair": 24,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 439,
+      "ms": 1442,
+      "entry": "IN-N20",
+      "pair": 24,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 2223,
+      "ms": 2781,
+      "entry": "IN-N19",
+      "pair": 25,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 488,
+      "ms": 924,
+      "entry": "IN-N20",
+      "pair": 25,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 2574,
+      "ms": 3051,
+      "entry": "IN-N28",
+      "pair": 26,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 445,
+      "ms": 868,
+      "entry": "IN-N20",
+      "pair": 26,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 3412,
+      "ms": 3895,
+      "entry": "IN-N28",
+      "pair": 27,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 459,
+      "ms": 926,
+      "entry": "IN-N20",
+      "pair": 27,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 2037,
+      "ms": 2579,
+      "entry": "IN-N28",
+      "pair": 28,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 456,
+      "ms": 889,
+      "entry": "IN-N20",
+      "pair": 28,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 1827,
+      "ms": 2296,
+      "entry": "IN-N19",
+      "pair": 29,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 455,
+      "ms": 862,
+      "entry": "IN-N20",
+      "pair": 29,
+      "hit": true
+    },
+    {
+      "node": "BASE",
+      "ok": true,
+      "tls_ms": 1816,
+      "ms": 2238,
+      "entry": "IN-N19",
+      "pair": 30,
+      "hit": false
+    },
+    {
+      "node": "WARM",
+      "ok": true,
+      "tls_ms": 477,
+      "ms": 923,
+      "entry": "IN-N20",
+      "pair": 30,
+      "hit": true
+    }
+  ],
+  "pairs_requested": 30,
+  "version": "v1.19.33",
+  "nodes": 36,
+  "qualification": [
+    {
+      "node": "N28",
+      "ok": false,
+      "error": "SSLEOFError"
+    },
+    {
+      "node": "N18",
+      "ok": false,
+      "error": "SSLEOFError"
+    },
+    {
+      "node": "N33",
+      "ok": false,
+      "error": "SSLEOFError"
+    },
+    {
+      "node": "N19",
+      "ok": false,
+      "error": "SSLEOFError"
+    },
+    {
+      "node": "N12",
+      "ok": false,
+      "error": "SSLEOFError"
+    },
+    {
+      "node": "N07",
+      "ok": true,
+      "tls_ms": 2927,
+      "ms": 3631
+    },
+    {
+      "node": "N22",
+      "ok": false,
+      "error": "SSLEOFError"
+    },
+    {
+      "node": "N29",
+      "ok": true,
+      "tls_ms": 4507,
+      "ms": 5005
+    },
+    {
+      "node": "N17",
+      "ok": false,
+      "error": "SSLEOFError"
+    },
+    {
+      "node": "N16",
+      "ok": true,
+      "tls_ms": 3463,
+      "ms": 4411
+    },
+    {
+      "node": "N26",
+      "ok": true,
+      "tls_ms": 6628,
+      "ms": 7727
+    },
+    {
+      "node": "N34",
+      "ok": false,
+      "error": "SSLEOFError"
+    },
+    {
+      "node": "N30",
+      "ok": true,
+      "tls_ms": 2331,
+      "ms": 2825
+    },
+    {
+      "node": "N15",
+      "ok": true,
+      "tls_ms": 4048,
+      "ms": 4878
+    },
+    {
+      "node": "N24",
+      "ok": true,
+      "tls_ms": 3478,
+      "ms": 4185
+    },
+    {
+      "node": "N25",
+      "ok": true,
+      "tls_ms": 3345,
+      "ms": 4109
+    },
+    {
+      "node": "N02",
+      "ok": true,
+      "tls_ms": 3778,
+      "ms": 4505
+    },
+    {
+      "node": "N23",
+      "ok": true,
+      "tls_ms": 3547,
+      "ms": 4244
+    },
+    {
+      "node": "N27",
+      "ok": true,
+      "tls_ms": 3571,
+      "ms": 4245
+    },
+    {
+      "node": "N35",
+      "ok": true,
+      "tls_ms": 4557,
+      "ms": 5594
+    },
+    {
+      "node": "N31",
+      "ok": true,
+      "tls_ms": 2718,
+      "ms": 3417
+    },
+    {
+      "node": "N05",
+      "ok": true,
+      "tls_ms": 3773,
+      "ms": 4467
+    },
+    {
+      "node": "N06",
+      "ok": true,
+      "tls_ms": 3944,
+      "ms": 4589
+    },
+    {
+      "node": "N09",
+      "ok": true,
+      "tls_ms": 2727,
+      "ms": 3364
+    },
+    {
+      "node": "N13",
+      "ok": true,
+      "tls_ms": 4422,
+      "ms": 5239
+    },
+    {
+      "node": "N20",
+      "ok": true,
+      "tls_ms": 2006,
+      "ms": 2442
+    },
+    {
+      "node": "N21",
+      "ok": true,
+      "tls_ms": 1998,
+      "ms": 2468
+    },
+    {
+      "node": "N11",
+      "ok": true,
+      "tls_ms": 2883,
+      "ms": 3535
+    },
+    {
+      "node": "N03",
+      "ok": true,
+      "tls_ms": 3101,
+      "ms": 3931
+    },
+    {
+      "node": "N01",
+      "ok": true,
+      "tls_ms": 3186,
+      "ms": 3928
+    },
+    {
+      "node": "N08",
+      "ok": true,
+      "tls_ms": 3428,
+      "ms": 4077
+    },
+    {
+      "node": "N04",
+      "ok": true,
+      "tls_ms": 3168,
+      "ms": 3863
+    },
+    {
+      "node": "N14",
+      "ok": true,
+      "tls_ms": 4699,
+      "ms": 5575
+    },
+    {
+      "node": "N10",
+      "ok": true,
+      "tls_ms": 3329,
+      "ms": 3964
+    },
+    {
+      "node": "N32",
+      "ok": true,
+      "tls_ms": 3737,
+      "ms": 4570
+    },
+    {
+      "node": "N36",
+      "ok": true,
+      "tls_ms": 3466,
+      "ms": 4478
+    },
+    {
+      "node": "N20",
+      "ok": true,
+      "tls_ms": 1885,
+      "ms": 2368
+    },
+    {
+      "node": "N21",
+      "ok": true,
+      "tls_ms": 1736,
+      "ms": 2185
+    },
+    {
+      "node": "N11",
+      "ok": true,
+      "tls_ms": 3034,
+      "ms": 3707
+    },
+    {
+      "node": "N30",
+      "ok": true,
+      "tls_ms": 2808,
+      "ms": 3736
+    },
+    {
+      "node": "N31",
+      "ok": true,
+      "tls_ms": 2056,
+      "ms": 2499
+    },
+    {
+      "node": "N09",
+      "ok": true,
+      "tls_ms": 3137,
+      "ms": 3788
+    },
+    {
+      "node": "N09",
+      "ok": true,
+      "tls_ms": 3389,
+      "ms": 4032
+    },
+    {
+      "node": "N11",
+      "ok": true,
+      "tls_ms": 2904,
+      "ms": 3544
+    },
+    {
+      "node": "N21",
+      "ok": true,
+      "tls_ms": 2335,
+      "ms": 2825
+    },
+    {
+      "node": "N30",
+      "ok": true,
+      "tls_ms": 2766,
+      "ms": 3272
+    },
+    {
+      "node": "N20",
+      "ok": true,
+      "tls_ms": 2109,
+      "ms": 2565
+    },
+    {
+      "node": "N31",
+      "ok": true,
+      "tls_ms": 2117,
+      "ms": 2547
+    }
+  ],
+  "winner": "N20",
+  "exit_before": true,
+  "cold": {
+    "node": "WARM",
+    "ok": true,
+    "tls_ms": 2600,
+    "ms": 3352
+  },
+  "exit_after": true,
+  "summary": {
+    "BASE": {
+      "total": 30,
+      "success": 30,
+      "median_ms": 2648.0,
+      "p95_ms": 4076
+    },
+    "WARM": {
+      "total": 30,
+      "success": 30,
+      "median_ms": 941.5,
+      "p95_ms": 1447
+    }
+  }
+}

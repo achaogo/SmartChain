@@ -1,0 +1,98 @@
+{
+  "node": "N20",
+  "samples": [
+    {
+      "arm": "WARM",
+      "tls_ms": 2030,
+      "ms": 2811,
+      "status": 200,
+      "hit": false
+    },
+    {
+      "arm": "BEST",
+      "tls_ms": 2260,
+      "ms": 2747,
+      "status": 200,
+      "hit": false
+    },
+    {
+      "arm": "WARM",
+      "tls_ms": 479,
+      "ms": 1012,
+      "status": 200,
+      "hit": true
+    },
+    {
+      "arm": "BEST",
+      "tls_ms": 2473,
+      "ms": 2924,
+      "status": 200,
+      "hit": false
+    },
+    {
+      "arm": "WARM",
+      "tls_ms": 439,
+      "ms": 1059,
+      "status": 200,
+      "hit": true
+    },
+    {
+      "arm": "BEST",
+      "tls_ms": 1888,
+      "ms": 2342,
+      "status": 200,
+      "hit": false
+    },
+    {
+      "arm": "WARM",
+      "tls_ms": 889,
+      "ms": 1564,
+      "status": 200,
+      "hit": true
+    },
+    {
+      "arm": "BEST",
+      "tls_ms": 2678,
+      "ms": 3989,
+      "status": 200,
+      "hit": false
+    },
+    {
+      "arm": "WARM",
+      "tls_ms": 616,
+      "ms": 1501,
+      "status": 200,
+      "hit": true
+    },
+    {
+      "arm": "BEST",
+      "tls_ms": 2151,
+      "ms": 2620,
+      "status": 200,
+      "hit": false
+    },
+    {
+      "arm": "WARM",
+      "tls_ms": 565,
+      "ms": 1690,
+      "status": 200,
+      "hit": true
+    },
+    {
+      "arm": "BEST",
+      "tls_ms": 1890,
+      "ms": 2630,
+      "status": 200,
+      "hit": false
+    },
+    {
+      "arm": "WARM",
+      "tls_ms": 448,
+      "ms": 911,
+      "status": 200,
+      "hit": true
+    }
+  ],
+  "exit_before": true,
+  "exit_after": true
+}
